@@ -48,4 +48,4 @@ Configuration d'un firewall pour protéger le serveur.
 
 13. Votre approche d'un point de vue légal et GDPR
 
-Concernant le GDPR, il n'y a aucune données qui sont récuperés. 
+> Concernant le GDPR, il n'y a aucune données qui sont récuperés. 
