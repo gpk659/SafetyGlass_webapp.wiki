@@ -1,4 +1,4 @@
-Welcome to the SafetyGlass_webapp wiki!
+Bienvenue sur le SafetyGlass_webapp wiki!
 
 1. La liste des points d'améliorations : 
  * Mise en place d'une authentification MFA (Authentification multifacteurs).
