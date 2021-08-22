@@ -40,19 +40,17 @@ https://clockify.me/shared/6122418ec16709305ef5beb7
 
 3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé
 
-4.3 Lien vers documentation de l'API
-
 4.8 Explications de ce qui a été réalisé pour la configuration serveur
 
+Installation d'un serveur VPS. Pour s'y connecter j'ai mis en place un système de connexion avec des clés privées et publiques pour renforcer la sécurité.
 
-6.1-2-3 Explications de ce qui a été réalisé pour les tests
+J'ai ensuite installer un serveur web apache avec l'ajout du serveur php pour pouvoir intéragir avec une base de donnée.
 
-7.1-2-3 Explications de ce qui a été réalisé pour la sécurité
+Installation de mariadb pour pouvoir mettre en place et configurer une base de donnée.
 
-7.4 Outil et compte-rendu pour tester la sécurité du site
+Configuration d'un firewall pour protéger le serveur.
+
 
 7.5 Votre approche d'un point de vue légal et GDPR
 
 Concernant le GDPR, il n'y a aucune données qui sont récuperés. 
-
-9.1  Outil et compte-rendu pour tester l'accessibilité du site
