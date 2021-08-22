@@ -13,6 +13,9 @@ Bienvenue sur le SafetyGlass_webapp wiki!
 
 4. Backlog avec US ordonnées par ordre d'importance
 
+
+
+
 5. Intéraction avec le client
 
 > Les intéractions avec le client se sont bien passées. Nous avions établis plusieurs objectifs à atteindre et pour chaque objectifs nous avons fait des retrosprectives pour évaluer les améliorations/changements à effectuer.
@@ -25,6 +28,7 @@ Dns bind pour pouvoir rendre le site accessible via un nom de domaine.
 
 7. Schémas
 
+https://github.com/gpk659/SafetyGlass_webapp/blob/main/backupfiles/shemadb.pdf
 
 8. Utilisation de git
 
