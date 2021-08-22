@@ -20,7 +20,8 @@ Bienvenue sur le SafetyGlass_webapp wiki!
 6. La listes des technologies utilisées et intégrées dans la projet
 > Intégration d'une base de donnée Mysql avec un serveur web/php. 
 Intégration du language web (notamment php,jquery, mysql).
-Mise en place d'un VPS (Virtual Private Server)
+Mise en place d'un VPS (Virtual Private Server).
+Dns bind pour pouvoir rendre le site accessible via un nom de domaine.
 
 7. Schémas
 
@@ -44,6 +45,7 @@ Mise en place d'un VPS (Virtual Private Server)
 J'ai ensuite installer un serveur web apache avec l'ajout du serveur php pour pouvoir intéragir avec une base de donnée.
 Installation de mariadb pour pouvoir mettre en place et configurer une base de donnée.
 Configuration d'un firewall pour protéger le serveur.
+Installation et configuration du server dns bind pour pouvoir rendre le site accessible via un nom de domaine et nom via l'adresse ip du serveur.
 
 
 13. Votre approche d'un point de vue légal et GDPR
