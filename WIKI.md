@@ -13,7 +13,7 @@ Bienvenue sur le SafetyGlass_webapp wiki!
 
 4. Backlog avec US ordonnées par ordre d'importance
 
-
+Voir rapport
 
 
 5. Intéraction avec le client
